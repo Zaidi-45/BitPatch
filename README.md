@@ -1,8 +1,6 @@
 # BitPatch for IGI-2: Covert Strike
 
 [![Version](https://img.shields.io/badge/Release-v1.0%20Latest-brightgreen.svg)](https://github.com/Zaidi-45/BitPatch/releases/latest)
-[![Website](https://img.shields.io/badge/Website-reviveigi2.com-blue.svg)](https://reviveigi2.com)
-[![Discord](https://img.shields.io/badge/Discord-Bitmasters-7289da.svg)](https://discord.gg/dvwcbGVeyV)
 [![License: Proprietary](https://img.shields.io/badge/License-Proprietary%20Freeware-red.svg)](LICENSE.md)
 
 <p align="center">
@@ -10,8 +8,6 @@
 </p>
 
 **BitPatch** is the premier, GOG-compliant multiplayer patch and engine wrapper for *Project I.G.I.-2: Covert Strike*. Following the shutdown of GameSpy and Qtracker, BitPatch safely hooks into the game engine via a local `wsock32.dll` to restore in-game server browsing through the active **OpenSpy** master server, while providing essential stability fixes for modern 64-bit operating systems (Windows 10 & Windows 11).
-
-Official Web Portal: [reviveigi2.com](https://reviveigi2.com)
 
 ---
 
@@ -24,8 +20,6 @@ Official Web Portal: [reviveigi2.com](https://reviveigi2.com)
 3. Allow Windows to overwrite existing files when prompted.
 4. Launch `igi2.exe` normally, navigate to **Multiplayer**, and servers will populate automatically via the OpenSpy master server.
 
-> 💡 **Tip:** Check live server activity, view active player counts, or join games in 1-click via the **`#server-list`** channel on our [Official Discord](https://discord.gg/dvwcbGVeyV).
-
 ### ⚠️ Antivirus & False-Positive Notice
 
 Because BitPatch uses DLL proxying (`wsock32.dll`) to intercept multiplayer sockets and deploys low-level x86 memory hooks to patch 20-year-old engine crashes, **antivirus engines flag it as a heuristic false positive** (often labeled generically as `HackTool`, `Gen:Variant.Yogi`, or `Malware.AI`).
@@ -33,15 +27,15 @@ Because BitPatch uses DLL proxying (`wsock32.dll`) to intercept multiplayer sock
 <details>
 <summary><b>Why does my antivirus flag BitPatch? (Click to expand)</b></summary>
 
-* **DLL Proxying / Sideloading:** BitPatch restores multiplayer without modifying original game files on disk. It loads alongside `igi2.exe` via Windows dynamic link library proxying (`wsock32.dll`). Security suites flag unknown custom DLL proxies by default.
-* **Engine Memory Patching:** To fix game-breaking memory corruptions (such as `0xCDCDCDCD` heap crashes, buffer overflows, and FPU stack faults), BitPatch allocates safe memory caves (`PAGE_EXECUTE_READWRITE`) and hooks game instructions in RAM.
-* **Legacy Trainer Heuristics:** The `Yogi` detection tag used by several scanners is a 20-year-old signature for *I.G.I.-2* memory trainers. Because BitPatch hooks the exact same game addresses to *block* cheats and trainers, heuristic scanners mistake the mitigation for the exploit.
-* **No Code-Signing Certificate:** BitPatch is a non-commercial, community-led freeware modification. Commercial Authenticode certificates cost hundreds of dollars annually, meaning new binary hashes must establish cloud reputation over time.
+- **DLL Proxying / Sideloading:** BitPatch restores multiplayer without modifying original game files on disk. It loads alongside `igi2.exe` via Windows dynamic link library proxying (`wsock32.dll`). Security suites flag unknown custom DLL proxies by default.
+- **Engine Memory Patching:** To fix game-breaking memory corruptions (such as `0xCDCDCDCD` heap crashes, buffer overflows, and FPU stack faults), BitPatch allocates safe memory caves (`PAGE_EXECUTE_READWRITE`) and hooks game instructions in RAM.
+- **Legacy Trainer Heuristics:** The `Yogi` detection tag used by several scanners is a 20-year-old signature for *I.G.I.-2* memory trainers. Because BitPatch hooks the exact same game addresses to *block* cheats and trainers, heuristic scanners mistake the mitigation for the exploit.
+- **No Code-Signing Certificate:** BitPatch is a non-commercial, community-led freeware modification. Commercial Authenticode certificates cost hundreds of dollars annually, meaning new binary hashes must establish cloud reputation over time.
 
 **How to run BitPatch cleanly:**
 1. Check the official SHA-256 hash in our GitHub Release notes.
 2. If your browser or Windows Defender blocks the download, add an exclusion for the IGI-2 directory or select **Keep / Allow on device**.
-3. For questions or manual binary auditing, join our [Discord Community](https://discord.gg/dvwcbGVeyV).
+3. For questions or manual binary auditing, open a ticket in the [Issues Tab](https://github.com/Zaidi-45/BitPatch/issues).
 </details>
 
 ---
@@ -65,7 +59,7 @@ Because BitPatch uses DLL proxying (`wsock32.dll`) to intercept multiplayer sock
 - **Beta Voice Lines:** Dedicated radio keybindings mapped to `Alt + T` and `Alt + I`.
 - **UI Restoration:** Restores the original animated menu system from *Project I.G.I.*
 
-> 📋 **Looking for complete patch notes?** View the full version-by-version technical changelog at [reviveigi2.com/changelog.html](https://reviveigi2.com/changelog.html).
+> 📋 **Looking for complete patch notes?** View the full version-by-version technical changelog in the [Releases Tab](https://github.com/Zaidi-45/BitPatch/releases).
 
 ---
 
@@ -144,46 +138,6 @@ This patch is fully compatible and heavily optimized for the official [GOG.com r
 
 ---
 
-## 🌐 Community & Dedicated Servers
-
-Looking to host a dedicated server, view live global player leaderboards, or download community map packs?
-
-<p align="center">
-  <a href="https://reviveigi2.com" target="_blank">
-    <img src="https://img.shields.io/badge/Website-0078D6?style=for-the-badge&logo=internetcomputer&logoColor=white" alt="Website" />
-  </a>&nbsp;
-  <a href="https://www.moddb.com/mods/igi2-multiplayer-bitpatch" target="_blank">
-    <img src="https://img.shields.io/badge/ModDB-B31010?style=for-the-badge&logo=modx&logoColor=white" alt="ModDB" />
-  </a>&nbsp;
-  <a href="https://www.facebook.com/BitmastersNetwork" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
-  </a>&nbsp;
-  <a href="https://www.youtube.com/@bitmastersofficial" target="_blank">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
-  </a>
-</p>
-
-<br />
-
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="400">
-        <br />
-        <a href="https://discord.gg/dvwcbGVeyV">
-          <img src="https://assets-global.website-files.com/6257adef93867e50d84d30e2/636e0a6a49cf127bf92de1e2_icon_clyde_blurple_RGB.png" width="68" alt="Discord" />
-          <br /><br />
-          <b><font size="4">Join the Official Bitmasters Community</font></b>
-        </a>
-        <br />
-        <p>Live <code>#server-list</code> Feeds · Matchmaking · Technical Support</p>
-      </td>
-    </tr>
-  </table>
-</div>
-
----
-
 ## ⚖️ License & Legal
 
 BitPatch binaries and configurations are proprietary freeware distributed under the terms of the [BitPatch End User License Agreement (EULA)](LICENSE.md).
@@ -192,7 +146,7 @@ BitPatch binaries and configurations are proprietary freeware distributed under 
 
 **Legal Disclaimer:** Project I.G.I.-2: Covert Strike is the registered trademark of its respective copyright holders. BitPatch is an independent community restoration project and is not affiliated with, sponsored by, or endorsed by Innerloop Studios, Codemasters, or GOG. This repository contains no base game executable binaries or proprietary level packages.
 
-**Attribution & Usage Policy:** You are free to utilize and reference this patch for community servers and modding initiatives. However, you **MUST** provide clear, visible credit to **Team Bitmasters** and include a direct link back to [reviveigi2.com](https://reviveigi2.com) or this GitHub repository. Decompiling, reverse engineering, bypassing anti-cheat modules, or re-uploading modified binaries under another name is strictly prohibited.
+**Attribution & Usage Policy:** You are free to utilize and reference this patch for community servers and modding initiatives. However, you **MUST** provide clear, visible credit to **Team Bitmasters** and include a direct link back to this GitHub repository. Decompiling, reverse engineering, bypassing anti-cheat modules, or re-uploading modified binaries under another name is strictly prohibited.
 
 ---
 *Developed and maintained by Team Bitmasters (2012–2026).*
