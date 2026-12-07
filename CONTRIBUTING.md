@@ -29,4 +29,4 @@ We actively seek community operators to:
 * Test custom community maps for missing texture files, spawn point loops, or memory leaks.
 * Document unhandled network packet anomalies.
 
-Join our [Discord Community](https://discord.gg/dvwcbGVeyV) to coordinate live server testing sessions with the developers.
+Open a ticket in the [Issues tab](https://github.com/Zaidi-45/BitPatch/issues) to coordinate live server testing sessions or submit packet logs to the developers.
