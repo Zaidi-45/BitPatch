@@ -11,7 +11,7 @@ Team Bitmasters grants you a personal, non-exclusive, non-transferable, revocabl
 You expressly agree NOT to:
 - Decompile, disassemble, reverse engineer, unpack, or attempt to derive the source code of any BitPatch binaries or security modules, except to the extent permitted by applicable law.
 - Modify, patch, bypass, or tamper with the anti-cheat verification routines or network security components.
-- Redistribute, re-upload, mirror, or bundle the Software on third-party websites, mod hubs, or physical media without explicit written permission from Team Bitmasters. Official downloads must be directed to reviveigi2.com or the official Team Bitmasters GitHub releases page.
+- Redistribute, re-upload, mirror, or bundle the Software on third-party websites, mod hubs, or physical media without explicit written permission from Team Bitmasters. Official downloads must be directed to the official Team Bitmasters GitHub releases page.
 - Sell, rent, lease, or commercially exploit BitPatch in any manner.
 
 ### 3. Ownership & Intellectual Property
