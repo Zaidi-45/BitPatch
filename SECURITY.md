@@ -2,7 +2,7 @@
 
 ## Supported Versions
 
-We actively monitor and patch security vulnerabilities for the current main release of the BitPatch client and server architecture. 
+We actively monitor and patch security vulnerabilities for the current main release of the BitPatch client and server architecture.
 
 | Version | Supported          |
 | ------- | ------------------ |
@@ -11,10 +11,10 @@ We actively monitor and patch security vulnerabilities for the current main rele
 
 ## Reporting a Vulnerability
 
-If you discover a security vulnerability, exploit, or cheat bypass within the BitPatch infrastructure, please **DO NOT** open a public GitHub issue. 
+If you discover a security vulnerability, exploit, or cheat bypass within the BitPatch infrastructure, please **DO NOT** open a public GitHub issue.
 
-Instead, report it directly to the Bitmasters administration team:
-1. Reach out to server staff securely via the official [Bitmasters Discord](https://discord.gg/dvwcbGVeyV).
-2. Detail the steps to reproduce the exploit.
+Instead, report it privately directly on GitHub:
+1. Submit a private report via the [GitHub Security Advisories tab](https://github.com/Zaidi-45/BitPatch/security/advisories/new).
+2. Detail the steps to reproduce the exploit or issue.
 
 We take security seriously and will work to issue a hotfix as quickly as possible.
