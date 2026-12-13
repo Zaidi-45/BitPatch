@@ -7,7 +7,15 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=40&pause=1800&color=6090EE&center=true&vCenter=true&width=600&height=60&lines=BITMASTERS%E2%84%A2;BACK+TO+NOSTALGIA" alt="Bitmasters Motto" />
 </p>
 
-**BitPatch** is the premier, GOG-compliant multiplayer patch and engine wrapper for *Project I.G.I.-2: Covert Strike*. Following the shutdown of GameSpy and Qtracker, BitPatch safely hooks into the game engine via a local `wsock32.dll` to restore in-game server browsing through the active **OpenSpy** master server, while providing essential stability fixes for modern 64-bit operating systems (Windows 10 & Windows 11).
+**BitPatch** is the premier, GOG-compliant multiplayer patch and engine wrapper for *Project I.G.I.-2: Covert Strike*. BitPatch safely hooks into the game engine via a local `wsock32.dll` to restore multiplayer functionality and provides essential stability, security, and anti-cheat fixes for modern 64-bit operating systems (Windows 10 & Windows 11).
+
+> [!IMPORTANT]
+> **Master Server Notice (OpenSpy Shutdown)**
+>
+> OpenSpy permanently shut down its public master servers in December 2026. As a result, the in-game **Internet server list** in `v1.0` will currently appear empty.
+>
+> - **Still Working:** Direct IP connections, LAN play, and all BitPatch anti-cheat, anti-crash, and modern OS fixes remain fully functional.
+> - **Status:** In-game server browsing will be fixed in an upcoming BitPatch update as soon as we migrate to a verified, stable master server.
 
 ---
 
@@ -18,7 +26,7 @@
 1. Download **`BitPatch-v1.0.zip`** from the official [Releases Tab](https://github.com/Zaidi-45/BitPatch/releases/latest).
 2. Extract all contents of the `.zip` archive directly into your main IGI-2 game folder (where `igi2.exe` is located).
 3. Allow Windows to overwrite existing files when prompted.
-4. Launch `igi2.exe` normally, navigate to **Multiplayer**, and servers will populate automatically via the OpenSpy master server.
+4. Launch `igi2.exe` normally and navigate to **Multiplayer** (use **Direct IP** to join active servers until the master server update is released).
 
 ### ⚠️ Antivirus & False-Positive Notice
 
